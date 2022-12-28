@@ -11,7 +11,7 @@ Checkout the shop under [w3shop.eth.limo](https://w3shop.eth.limo) (or directly 
 Welcome to the documentation of the W3Shop dApp. 
 This documentation should help you to understand what technologies are used and how they work.
 
-## Protocol Flow Charts
+On the right side menu you see the current pages.
 
-* Buy Process
-
+---
+**Missing Something?** If you find some piece of information missing, feel free to open up an [issue](https://github.com/tfelix/w3shop/issues) and describe what you would like to see here.
